@@ -1,0 +1,444 @@
+
+(object Petal
+    version    	42
+    _written   	"Rose 4.5.8054a"
+    charSet    	0)
+
+(object Design "Logical View"
+    is_unit    	TRUE
+    is_loaded  	TRUE
+    defaults   	(object defaults
+	rightMargin 	0.250000
+	leftMargin 	0.250000
+	topMargin  	0.250000
+	bottomMargin 	0.500000
+	pageOverlap 	0.250000
+	clipIconLabels 	TRUE
+	autoResize 	TRUE
+	snapToGrid 	TRUE
+	gridX      	16
+	gridY      	16
+	defaultFont 	(object Font
+	    size       	10
+	    face       	"Arial"
+	    bold       	FALSE
+	    italics    	FALSE
+	    underline  	FALSE
+	    strike     	FALSE
+	    color      	0
+	    default_color 	TRUE)
+	showMessageNum 	1
+	showClassOfObject 	TRUE
+	notation   	"Unified")
+    root_usecase_package 	(object Class_Category "Use Case View"
+	quid       	"65247C6501EB"
+	exportControl 	"Public"
+	global     	TRUE
+	logical_models 	(list unit_reference_list)
+	logical_presentations 	(list unit_reference_list
+	    (object UseCaseDiagram "Main"
+		quid       	"65247C6502A6"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    root_category 	(object Class_Category "Logical View"
+	quid       	"65247C6501EA"
+	exportControl 	"Public"
+	global     	TRUE
+	subsystem  	"Component View"
+	quidu      	"65247C6501EC"
+	logical_models 	(list unit_reference_list
+	    (object Class "admin"
+		quid       	"65247C7403BA"
+		stereotype 	"Actor")
+	    (object UseCase "uploadDataset"
+		quid       	"65247C8E0002")
+	    (object UseCase "generateTraining&testingImages"
+		quid       	"65247C990140")
+	    (object UseCase "GenerateCNNModel"
+		quid       	"65247CAB0368")
+	    (object UseCase "uploadTrafficSing"
+		quid       	"65247CB4014B")
+	    (object UseCase "recongizeTrafficSing"
+		quid       	"65247CC002A3")
+	    (object UseCase "logout"
+		quid       	"65247CC90291")
+	    (object Association "$UNNAMED$0"
+		quid       	"65247CCD0165"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$1"
+			quid       	"65247CCF0002"
+			supplier   	"Logical View::uploadDataset"
+			quidu      	"65247C8E0002"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$2"
+			quid       	"65247CCF0003"
+			supplier   	"Logical View::admin"
+			quidu      	"65247C7403BA"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$3"
+		quid       	"65247CD1007F"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$4"
+			quid       	"65247CD1036B"
+			supplier   	"Logical View::generateTraining&testingImages"
+			quidu      	"65247C990140"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$5"
+			quid       	"65247CD1036C"
+			supplier   	"Logical View::admin"
+			quidu      	"65247C7403BA"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$6"
+		quid       	"65247CD30212"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$7"
+			quid       	"65247CD4004C"
+			supplier   	"Logical View::GenerateCNNModel"
+			quidu      	"65247CAB0368"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$8"
+			quid       	"65247CD4004D"
+			supplier   	"Logical View::admin"
+			quidu      	"65247C7403BA"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$9"
+		quid       	"65247CD50256"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$10"
+			quid       	"65247CD60153"
+			supplier   	"Logical View::uploadTrafficSing"
+			quidu      	"65247CB4014B"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$11"
+			quid       	"65247CD60154"
+			supplier   	"Logical View::admin"
+			quidu      	"65247C7403BA"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$12"
+		quid       	"65247CD703AB"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$13"
+			quid       	"65247CD8020C"
+			supplier   	"Logical View::recongizeTrafficSing"
+			quidu      	"65247CC002A3"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$14"
+			quid       	"65247CD8020D"
+			supplier   	"Logical View::admin"
+			quidu      	"65247C7403BA"
+			is_navigable 	TRUE)))
+	    (object Association "$UNNAMED$15"
+		quid       	"65247CDA014B"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$16"
+			quid       	"65247CDB0073"
+			supplier   	"Logical View::logout"
+			quidu      	"65247CC90291"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$17"
+			quid       	"65247CDB0074"
+			supplier   	"Logical View::admin"
+			quidu      	"65247C7403BA"
+			is_navigable 	TRUE))))
+	logical_presentations 	(list unit_reference_list
+	    (object ClassDiagram "Main"
+		quid       	"65247C6502A7"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list
+		    (object UseCaseView "Logical View::uploadDataset" @1
+			location   	(1136, 176)
+			label      	(object ItemLabel
+			    Parent_View 	@1
+			    location   	(1136, 314)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	631
+			    justify    	0
+			    label      	"uploadDataset")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247C8E0002"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::generateTraining&testingImages" @2
+			location   	(1136, 448)
+			label      	(object ItemLabel
+			    Parent_View 	@2
+			    location   	(1136, 586)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	631
+			    justify    	0
+			    label      	"generateTraining&testingImages")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247C990140"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::GenerateCNNModel" @3
+			location   	(1120, 704)
+			label      	(object ItemLabel
+			    Parent_View 	@3
+			    location   	(1120, 842)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	631
+			    justify    	0
+			    label      	"GenerateCNNModel")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247CAB0368"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::uploadTrafficSing" @4
+			location   	(1120, 960)
+			label      	(object ItemLabel
+			    Parent_View 	@4
+			    location   	(1120, 1098)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"uploadTrafficSing")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247CB4014B"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::recongizeTrafficSing" @5
+			location   	(1120, 1184)
+			label      	(object ItemLabel
+			    Parent_View 	@5
+			    location   	(1120, 1322)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	633
+			    justify    	0
+			    label      	"recongizeTrafficSing")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247CC002A3"
+			height     	118
+			autoResize 	TRUE)
+		    (object UseCaseView "Logical View::logout" @6
+			location   	(1104, 1408)
+			label      	(object ItemLabel
+			    Parent_View 	@6
+			    location   	(1104, 1546)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	631
+			    justify    	0
+			    label      	"logout")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247CC90291"
+			height     	118
+			autoResize 	TRUE)
+		    (object ClassView "Class" "Logical View::admin" @7
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(240, 896)
+			label      	(object ItemLabel
+			    Parent_View 	@7
+			    location   	(240, 1056)
+			    anchor_loc 	1
+			    nlines     	2
+			    max_width  	325
+			    justify    	0
+			    label      	"admin")
+			icon       	"Actor"
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247C7403BA"
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$0" @8
+			location   	(651, 563)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"65247CCD0165"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$1" @9
+				Parent_View 	@8
+				location   	(411, -333)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CCF0002"
+				client     	@8
+				supplier   	@1
+				line_style 	0)
+			    (object RoleView "$UNNAMED$2" @10
+				Parent_View 	@8
+				location   	(411, -333)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CCF0003"
+				client     	@8
+				supplier   	@7
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$3" @11
+			location   	(574, 726)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"65247CD1007F"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$4" @12
+				Parent_View 	@11
+				location   	(334, -170)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CD1036B"
+				client     	@11
+				supplier   	@2
+				line_style 	0)
+			    (object RoleView "$UNNAMED$5" @13
+				Parent_View 	@11
+				location   	(334, -170)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CD1036C"
+				client     	@11
+				supplier   	@7
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$6" @14
+			location   	(652, 802)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"65247CD30212"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$7" @15
+				Parent_View 	@14
+				location   	(412, -94)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CD4004C"
+				client     	@14
+				supplier   	@3
+				line_style 	0)
+			    (object RoleView "$UNNAMED$8" @16
+				Parent_View 	@14
+				location   	(412, -94)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CD4004D"
+				client     	@14
+				supplier   	@7
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$9" @17
+			location   	(652, 923)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"65247CD50256"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$10" @18
+				Parent_View 	@17
+				location   	(412, 27)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CD60153"
+				client     	@17
+				supplier   	@4
+				line_style 	0)
+			    (object RoleView "$UNNAMED$11" @19
+				Parent_View 	@17
+				location   	(412, 27)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CD60154"
+				client     	@17
+				supplier   	@7
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$12" @20
+			location   	(652, 1028)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"65247CD703AB"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$13" @21
+				Parent_View 	@20
+				location   	(412, 132)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CD8020C"
+				client     	@20
+				supplier   	@5
+				line_style 	0)
+			    (object RoleView "$UNNAMED$14" @22
+				Parent_View 	@20
+				location   	(412, 132)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CD8020D"
+				client     	@20
+				supplier   	@7
+				line_style 	0)))
+		    (object AssociationViewNew "$UNNAMED$15" @23
+			location   	(652, 1138)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"65247CDA014B"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$16" @24
+				Parent_View 	@23
+				location   	(412, 242)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CDB0073"
+				client     	@23
+				supplier   	@6
+				line_style 	0)
+			    (object RoleView "$UNNAMED$17" @25
+				Parent_View 	@23
+				location   	(412, 242)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247CDB0074"
+				client     	@23
+				supplier   	@7
+				line_style 	0)))))))
+    root_subsystem 	(object SubSystem "Component View"
+	quid       	"65247C6501EC"
+	physical_models 	(list unit_reference_list)
+	physical_presentations 	(list unit_reference_list
+	    (object Module_Diagram "Main"
+		quid       	"65247C6502A5"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    process_structure 	(object Processes
+	quid       	"65247C6501ED"
+	ProcsNDevs 	(list
+	    (object Process_Diagram "Deployment View"
+		quid       	"65247C6501EF"
+		title      	"Deployment View"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    properties 	(object Properties
+	quid       	"65247C6501EE"))

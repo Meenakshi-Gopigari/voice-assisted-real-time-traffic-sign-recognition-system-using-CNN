@@ -1,0 +1,242 @@
+
+(object Petal
+    version    	42
+    _written   	"Rose 4.5.8054a"
+    charSet    	0)
+
+(object Design "Logical View"
+    is_unit    	TRUE
+    is_loaded  	TRUE
+    defaults   	(object defaults
+	rightMargin 	0.250000
+	leftMargin 	0.250000
+	topMargin  	0.250000
+	bottomMargin 	0.500000
+	pageOverlap 	0.250000
+	clipIconLabels 	TRUE
+	autoResize 	TRUE
+	snapToGrid 	TRUE
+	gridX      	16
+	gridY      	16
+	defaultFont 	(object Font
+	    size       	10
+	    face       	"Arial"
+	    bold       	FALSE
+	    italics    	FALSE
+	    underline  	FALSE
+	    strike     	FALSE
+	    color      	0
+	    default_color 	TRUE)
+	showMessageNum 	1
+	showClassOfObject 	TRUE
+	notation   	"Unified")
+    root_usecase_package 	(object Class_Category "Use Case View"
+	quid       	"65247D0900D9"
+	exportControl 	"Public"
+	global     	TRUE
+	logical_models 	(list unit_reference_list)
+	logical_presentations 	(list unit_reference_list
+	    (object UseCaseDiagram "Main"
+		quid       	"65247D090135"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    root_category 	(object Class_Category "Logical View"
+	quid       	"65247D0900D8"
+	exportControl 	"Public"
+	global     	TRUE
+	subsystem  	"Component View"
+	quidu      	"65247D0900DA"
+	logical_models 	(list unit_reference_list
+	    (object Class "Admin"
+		quid       	"65247D0C011A"
+		operations 	(list Operations
+		    (object Operation "login"
+			quid       	"65247D1E02AE"
+			concurrency 	"Sequential"
+			opExportControl 	"Public"
+			uid        	0)
+		    (object Operation "uploadDataset"
+			quid       	"65247D2D01A3"
+			concurrency 	"Sequential"
+			opExportControl 	"Public"
+			uid        	0)
+		    (object Operation "generateTrain&TestImages"
+			quid       	"65247D330086"
+			concurrency 	"Sequential"
+			opExportControl 	"Public"
+			uid        	0)
+		    (object Operation "GenerateCNNModel"
+			quid       	"65247D390147"
+			concurrency 	"Sequential"
+			opExportControl 	"Public"
+			uid        	0)
+		    (object Operation "uploadTrafficSing"
+			quid       	"65247D3E01FA"
+			concurrency 	"Sequential"
+			opExportControl 	"Public"
+			uid        	0)
+		    (object Operation "recognizeTrafficSign"
+			quid       	"65247D4303D0"
+			concurrency 	"Sequential"
+			opExportControl 	"Public"
+			uid        	0)
+		    (object Operation "logout"
+			quid       	"65247D4C0207"
+			concurrency 	"Sequential"
+			opExportControl 	"Public"
+			uid        	0))
+		class_attributes 	(list class_attribute_list
+		    (object ClassAttribute "username"
+			quid       	"65247D120317")
+		    (object ClassAttribute "password"
+			quid       	"65247D160005")
+		    (object ClassAttribute "imageDataset"
+			quid       	"65247D2301AA")))
+	    (object Class "System"
+		quid       	"65247D51019E"
+		operations 	(list Operations
+		    (object Operation "performingOperations"
+			quid       	"65247D56009C"
+			concurrency 	"Sequential"
+			opExportControl 	"Public"
+			uid        	0))
+		class_attributes 	(list class_attribute_list
+		    (object ClassAttribute "imagedataset"
+			quid       	"65247D5E0139")))
+	    (object Association "$UNNAMED$0"
+		quid       	"65247D6F0086"
+		roles      	(list role_list
+		    (object Role "$UNNAMED$1"
+			quid       	"65247D6F028E"
+			supplier   	"Logical View::System"
+			quidu      	"65247D51019E"
+			is_navigable 	TRUE)
+		    (object Role "$UNNAMED$2"
+			quid       	"65247D6F028F"
+			supplier   	"Logical View::Admin"
+			quidu      	"65247D0C011A"
+			is_navigable 	TRUE))))
+	logical_presentations 	(list unit_reference_list
+	    (object ClassDiagram "Main"
+		quid       	"65247D0900DE"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list
+		    (object ClassView "Class" "Logical View::System" @1
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(1744, 720)
+			label      	(object ItemLabel
+			    Parent_View 	@1
+			    location   	(1521, 614)
+			    fill_color 	12058623
+			    nlines     	1
+			    max_width  	446
+			    justify    	0
+			    label      	"System")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247D51019E"
+			compartment 	(object Compartment
+			    Parent_View 	@1
+			    location   	(1521, 674)
+			    icon_style 	"Icon"
+			    fill_color 	12058623
+			    anchor     	2
+			    nlines     	3
+			    max_width  	468)
+			width      	464
+			height     	236
+			annotation 	8
+			autoResize 	TRUE)
+		    (object ClassView "Class" "Logical View::Admin" @2
+			ShowCompartmentStereotypes 	TRUE
+			IncludeAttribute 	TRUE
+			IncludeOperation 	TRUE
+			location   	(736, 720)
+			label      	(object ItemLabel
+			    Parent_View 	@2
+			    location   	(468, 414)
+			    fill_color 	12058623
+			    nlines     	1
+			    max_width  	536
+			    justify    	0
+			    label      	"Admin")
+			icon_style 	"Icon"
+			line_color 	3342489
+			fill_color 	12058623
+			quidu      	"65247D0C011A"
+			compartment 	(object Compartment
+			    Parent_View 	@2
+			    location   	(468, 474)
+			    icon_style 	"Icon"
+			    fill_color 	12058623
+			    anchor     	2
+			    nlines     	11
+			    max_width  	535)
+			width      	554
+			height     	636
+			annotation 	8
+			autoResize 	TRUE)
+		    (object AssociationViewNew "$UNNAMED$0" @3
+			location   	(1262, 720)
+			stereotype 	TRUE
+			line_color 	3342489
+			quidu      	"65247D6F0086"
+			roleview_list 	(list RoleViews
+			    (object RoleView "$UNNAMED$1" @4
+				Parent_View 	@3
+				location   	(526, 0)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247D6F028E"
+				client     	@3
+				supplier   	@1
+				line_style 	0)
+			    (object RoleView "$UNNAMED$2" @5
+				Parent_View 	@3
+				location   	(526, 0)
+				stereotype 	TRUE
+				line_color 	3342489
+				quidu      	"65247D6F028F"
+				client     	@3
+				supplier   	@2
+				line_style 	0)))))))
+    root_subsystem 	(object SubSystem "Component View"
+	quid       	"65247D0900DA"
+	physical_models 	(list unit_reference_list)
+	physical_presentations 	(list unit_reference_list
+	    (object Module_Diagram "Main"
+		quid       	"65247D090134"
+		title      	"Main"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    process_structure 	(object Processes
+	quid       	"65247D0900DB"
+	ProcsNDevs 	(list
+	    (object Process_Diagram "Deployment View"
+		quid       	"65247D0900DD"
+		title      	"Deployment View"
+		zoom       	100
+		max_height 	28350
+		max_width  	21600
+		origin_x   	0
+		origin_y   	0
+		items      	(list diagram_item_list))))
+    properties 	(object Properties
+	quid       	"65247D0900DC"))
